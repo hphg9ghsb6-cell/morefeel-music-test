@@ -11,31 +11,37 @@
   <audio id="bgm" src="music/bgm.mp3" loop></audio>
 
   <button id="music-btn" class="music-btn">播放音乐 ♫</button>
-  
+
   <main class="container">
     <section id="start-page" class="card">
       <p class="label">More Feel Music Test</p>
       <h1>你是哪一首莫非定律乐团？</h1>
       <p class="intro">
         有人像旧磁带，保存着回忆里的声音；有人像星期天夜晚，适合发生一场暧昧的约会；
-        也有人像纸星星，把愿望折进沉默里。
+        有人像纸星星，把愿望折进沉默里；也有人像彗星、终曲或一场漂亮的逃离。
       </p>
       <button id="start-btn">进入私人电影院</button>
     </section>
 
     <section id="quiz-page" class="card hidden">
       <p id="progress" class="label">Track 01 / 10</p>
+
       <div class="progress-bar">
         <div id="progress-fill"></div>
       </div>
 
       <h2 id="question-title">问题会显示在这里</h2>
 
+      <p class="tip">可以多选，每题最多选择 2 个。选好后点击“播放下一轨”。</p>
+
       <div id="options-box" class="options"></div>
+
+      <button id="next-btn" class="next-btn" disabled>至少选择一个选项</button>
     </section>
 
     <section id="result-page" class="card hidden">
       <p class="label">测试完成</p>
+
       <h1 id="result-song">《歌曲名》</h1>
       <h2 id="result-title">人格标题</h2>
 

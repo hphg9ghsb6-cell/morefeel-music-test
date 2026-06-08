@@ -19,7 +19,7 @@ body {
 
 .container {
   width: 100%;
-  max-width: 720px;
+  max-width: 760px;
 }
 
 .card {
@@ -52,7 +52,7 @@ h1 {
 h2 {
   font-size: 26px;
   line-height: 1.4;
-  margin: 26px 0 22px;
+  margin: 26px 0 12px;
 }
 
 .intro {
@@ -60,6 +60,13 @@ h2 {
   line-height: 1.8;
   color: #eadfd5;
   margin-bottom: 32px;
+}
+
+.tip {
+  color: #d8c9bd;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 18px;
 }
 
 button {
@@ -72,7 +79,7 @@ button {
   font-size: 17px;
   font-weight: 700;
   cursor: pointer;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background 0.2s ease;
 }
 
 button:hover {
@@ -80,11 +87,21 @@ button:hover {
   opacity: 0.92;
 }
 
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+}
+
 .second-btn {
   margin-top: 14px;
   background: transparent;
   color: #fff7ec;
   border: 1px solid rgba(255, 247, 236, 0.35);
+}
+
+.next-btn {
+  margin-top: 22px;
 }
 
 .options {
@@ -104,6 +121,12 @@ button:hover {
 
 .option-btn:hover {
   background: rgba(255, 247, 236, 0.16);
+}
+
+.option-btn.selected {
+  background: linear-gradient(135deg, rgba(255, 138, 161, 0.35), rgba(244, 193, 109, 0.3));
+  border-color: rgba(244, 193, 109, 0.9);
+  color: #fff7ec;
 }
 
 .progress-bar {
@@ -136,20 +159,6 @@ button:hover {
   line-height: 1.7;
 }
 
-@media (max-width: 600px) {
-  .card {
-    padding: 28px 22px;
-    border-radius: 22px;
-  }
-
-  h1 {
-    font-size: 32px;
-  }
-
-  h2 {
-    font-size: 22px;
-  }
-}
 .music-btn {
   position: fixed;
   top: 18px;
@@ -167,4 +176,30 @@ button:hover {
 
 .music-btn:hover {
   background: rgba(255, 247, 236, 0.22);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 18px;
+  }
+
+  .card {
+    padding: 28px 22px;
+    border-radius: 22px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .music-btn {
+    top: 12px;
+    right: 12px;
+    font-size: 13px;
+    padding: 8px 12px;
+  }
 }
