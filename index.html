@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你是哪一首莫非定律乐团？</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <audio id="bgm" src="music/bgm.mp3" loop></audio>
+
+  <button id="music-btn" class="music-btn">播放音乐 ♫</button>
+  
+  <main class="container">
+    <section id="start-page" class="card">
+      <p class="label">More Feel Music Test</p>
+      <h1>你是哪一首莫非定律乐团？</h1>
+      <p class="intro">
+        有人像旧磁带，保存着回忆里的声音；有人像星期天夜晚，适合发生一场暧昧的约会；
+        也有人像纸星星，把愿望折进沉默里。
+      </p>
+      <button id="start-btn">进入私人电影院</button>
+    </section>
+
+    <section id="quiz-page" class="card hidden">
+      <p id="progress" class="label">Track 01 / 10</p>
+      <div class="progress-bar">
+        <div id="progress-fill"></div>
+      </div>
+
+      <h2 id="question-title">问题会显示在这里</h2>
+
+      <div id="options-box" class="options"></div>
+    </section>
+
+    <section id="result-page" class="card hidden">
+      <p class="label">测试完成</p>
+      <h1 id="result-song">《歌曲名》</h1>
+      <h2 id="result-title">人格标题</h2>
+
+      <p id="result-description" class="result-text"></p>
+
+      <div class="result-info">
+        <p><strong>关键词：</strong><span id="result-keywords"></span></p>
+        <p><strong>适合收听时刻：</strong><span id="result-time"></span></p>
+      </div>
+
+      <button id="restart-btn">再播放一次</button>
+      <button id="copy-btn" class="second-btn">复制我的结果</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
